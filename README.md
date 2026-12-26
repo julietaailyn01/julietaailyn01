@@ -1,31 +1,69 @@
-### Hi there! I'm Juli 👋
 
-![Banner de Linkedin Asistente Virtual Aesthetic Rosa y rojo](https://github.com/user-attachments/assets/5b4c5afa-bce4-4f20-873b-73d7487cd9ed)
+# Hi, I'm Julieta Ailyn Mosquera 👋
 
+**Senior Software Engineer · Applied AI & Machine Learning**
 
-### About me
+Based in Buenos Aires, Argentina 🇦🇷
 
-I'm a passionate web developer with one year of professional experience in the industry. Currently, my focus is on building applications using a tech stack that includes TypeScript, React Query, Next.js, and Chakra UI. My technical toolkit encompasses a diverse set of technologies, including TypeScript, JavaScript, React, Redux, Next.js, Node.js, Express, Sequelize, and PostgreSQL.
+[Portfolio](https://juailyn.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/julietaailyn/) · [Ailyn Labs](https://ailynlabs.com/)
 
-In my current role, I don't just code; I also handle functional analysis and create mockups. While we operate under agile methodologies, I stand out by taking on and executing various tasks, actively engaging in the development process.
+## About me
 
-I've had the privilege of collaborating with a multidisciplinary team of developers, enriching my experience in terms of teamwork and continuous learning. Additionally, I'm constantly updating my skills through courses, such as the most recent one I completed in C#.
+I'm a Senior Full Stack Developer and Computer Engineering student with professional software development experience since 2021.
 
-My primary passion lies in frontend development, but my future vision is directed towards the realm of mobile development. I'm excited about the prospect of delving into creating my own mobile applications, exploring the intersection between user experience and functionality in this field.
+I currently work at Universidad Nacional de Avellaneda, contributing to the development of a regulatory platform for OCEBA, a provincial public-sector agency in Argentina.
 
-### Skills
-- React
-- Redux
-- Express
-- TypeScript
-- Next.js
-- Node.js
-- PostgreSQL
-- Sequalize
-- Mongo
+My focus is on software engineering, applied artificial intelligence, machine learning and agentic AI systems.
 
-### Contact me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin&style=flat-square)](https://www.linkedin.com/in/julieta-ailyn-mosquera-14a331205/)
+## Featured projects
+
+### Clara — Local Agentic AI Platform
+
+A local-first AI platform designed around persistent memory, agent orchestration, supervised tool execution and local LLM inference.
+
+- Project-scoped memory and persistent workflows
+- Human-in-the-loop approvals
+- GPU resource management
+- Model evaluation and benchmarking
+- Docker-based execution isolation
+- 151 passing automated tests
+
+**Stack:** Python, TypeScript, React, Node.js, SQLite, Ollama, Docker.
+
+[Explore Clara](https://github.com/julietaailyn01/clara-agentic-ai)
+
+### Ailyn Labs
+
+An independent software and digital product studio focused on building applications, integrating cloud services and developing digital products.
+
+[Visit Ailyn Labs](https://ailynlabs.com/)
+
+## Technical skills
+
+| Area | Technologies |
+|---|---|
+| Languages | Python, TypeScript, JavaScript, C#, Java |
+| Frontend | React, Next.js, Redux, HTML, CSS |
+| Backend | Node.js, Express, Fastify, .NET, REST APIs |
+| Databases | PostgreSQL, SQL Server, SQLite |
+| AI & ML | LLMs, embeddings, agent orchestration, supervised learning, model evaluation |
+| DevOps | Docker, Git, GitHub Actions, CI/CD |
+| Currently exploring | LangChain, LangGraph, MLOps, Kubernetes |
+
+## Education
+
+- Computer Engineering — UNDAV (2025–Present)
+- Machine Learning — DeepLearning.AI
+- DevOps — Udemy
+- Full Stack Development — SoyHenry
+- EF SET English Certificate — C1 Advanced
+
+## Contact
+
+- Portfolio: [juailyn.vercel.app](https://juailyn.vercel.app/)
+- LinkedIn: [julietaailyn](https://www.linkedin.com/in/julietaailyn/)
+- Email: julietaailyn01@gmail.com
+
 
 
 
